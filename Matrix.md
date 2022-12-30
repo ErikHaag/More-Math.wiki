@@ -87,4 +87,10 @@ Returns true if `this` is a square matrix.
 Does gaussian elimination on `this`, row reducing the matrix.
 
 ### determinate
-returns the determinate of `this`
+Returns the determinate of `this`.
+
+### inverse
+Returns the inverse of `this` if it a square matrix with a non zero determinate.
+
+### augment
+Concats the columns of `this` with another matrix if they have the same amount of rows.
