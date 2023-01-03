@@ -28,7 +28,8 @@ returns a copy of the matrix so you can manipulate it without affecting the orig
 A = ![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix})
 
 copy = ![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}3&4\\\\0&\frac{2}{3}\\end{bmatrix})
-
+### add
+adds the argument matrix to `this` if they have the same size
 ### swapRows
 swaps 2 rows of a matrix, where the top row is row 0.
 
