@@ -2,7 +2,7 @@
 ## Constructor
 ### Columns
 the number of columns this matrix will have.
-### ...indicies
+### ...indices
 The values in the matrix in reading order. can be Numbers, BigInts, or Rationals. They all get converted to Rationals.
 
     let A = new Matrix(2,1,2,3,4);
