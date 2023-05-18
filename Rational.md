@@ -62,18 +62,15 @@ repeated multiplication, only accepts BigInts to avoid radicals.
     let frac = new Rational(5n,3n);
     frac.pow(3n);
     console.log(frac.toLatex()); // "\frac{125}{27}"
-## Note on comparisons
-for small numerators and denominators, using `.value()` is fine; but if you are adding rationals together; it'll get imprecise in a hurry.
 
-     if (frac1.value() < frac2.value()) {
-         // do something
-     }
+### compare
+does a comparison on `this` and the argument, returning -1, 0, or 1
 
-using `.numerator` and `.denominator` like so will compare BigInts, increasing the accuracy of the test.
-
-     if (frac1.numerator * frac2.denominator < frac1.denominator * frac2.numerator) {
-         // do something
-     }
+     let A = new Rational(5n,2n);
+     let B = new Rational(3n,4n);
+     console.log(A.compare(B)); // 1
+     console.log(A.compare(A)); // 0
+     console.log(B.compare(A)); // -1
 
 
 
