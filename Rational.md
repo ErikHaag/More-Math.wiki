@@ -8,7 +8,7 @@ the denominator of the fraction, can't be less than 1. (default is 1)
 
     let fraction1 = new Rational(4n); // fraction1 is 4/1
 
-    let fraction2 = new Rational(5n,3n); // fraction2 is 5/3
+    let fraction2 = new Rational(5n, 3n); // fraction2 is 5/3
 
 ## Methods
 ### toLatex
@@ -20,7 +20,7 @@ returns the latex string corresponding to `this`
 ### clone 
 returns a copy of `this` so you can manipulate the copy without affecting the original.
 
-    let frac = new Rational(5n,2n);
+    let frac = new Rational(5n, 2n);
     let copy= frac.clone();
     copy.mult(new Rational(2n));
     console.log(frac.value() == copy.value()); //false
@@ -59,15 +59,16 @@ these functions act like assignment operators, but for Rationals.
 ### pow
 repeated multiplication, only accepts BigInts to avoid radicals.
 
-    let frac = new Rational(5n,3n);
+    let frac = new Rational(5n, 3n);
     frac.pow(3n);
     console.log(frac.toLatex()); // "\frac{125}{27}"
 
 ### compare
 does a comparison on `this` and the argument, returning -1, 0, or 1
 
-     let A = new Rational(5n,2n);
-     let B = new Rational(3n,4n);
+     let A = new Rational(5n, 2n);
+     let B = new Rational(3n, 4n);
+     # A > B
      console.log(A.compare(B)); // 1
      console.log(A.compare(A)); // 0
      console.log(B.compare(A)); // -1
