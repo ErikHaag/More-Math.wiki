@@ -44,8 +44,8 @@ simplifies the rational it applies to, you don't need to use this as almost ever
 ### value
 returns a Number that the Rational represents
 
-  let frac = new Rational(5n, 2n);
-  console.log(frac.value()); // 2.5
+    let frac = new Rational(5n, 2n);
+    console.log(frac.value()); // 2.5
 
 ### add, sub, mult, and div
 these functions act like assignment operators, but for Rationals.
