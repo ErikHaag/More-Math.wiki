@@ -1,48 +1,51 @@
-# MathJS
-MathJS is an object that has some functions used internally. But you can use them too! All functions are compatible with [BigInts](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt).
+# BigMathJS
+BigMathJS is an object that has some functions used internally. But you can use them too! All functions are compatible with [BigInts](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt).
 ## Functions
-### gcd
-Takes 2 arguments and returns the greatest integer that divides into them both.
-
-`MathJS.gcd(5n,3n); // 1n`
-
-`MathJS.gcd(10n,4n); // 2n`
-
 ### abs
 A version of [`Math.abs();`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs) that accepts BigInts
 
-`MathJS.abs(-1n); // 1n`
+`BigMathJS.abs(-1n); // 1n`
 
 `Math.abs(-1n); // Cannot convert a BigInt value to a number`
 
 ### defactor
-divides the second argument into the first argument until it can't do the division, then returns the quotient.
+divides the second argument into the first argument until it can't do the division, then returns the remainder.
 
-`MathJS.defactor(128, 2); // 1`
+`BigMathJS.defactor(128, 2); // 1`
 
-`MathJS.defactor(128,3); // 128`
+`BigMathJS.defactor(128,3); // 128`
 
-### bigFactorial
-returns a BigInt equating to the argument [factorial](https://en.wikipedia.org/wiki/Factorial), because why not.
+### factorial
+returns a BigInt equating to the argument [factorial](https://en.wikipedia.org/wiki/Factorial).
 
-`MathJS.bigFactorial(7); // 5040n`
+`BigMathJS.bigFactorial(7); // 5040n`
 
-`MathJS.bigFactorial(5n); // 120n`
+`BigMathJS.bigFactorial(5n); // 120n`
 
-### calculateConstants
-computes rational approximations of [e](https://en.wikipedia.org/wiki/E_(mathematical_constant)) and [pi](https://en.wikipedia.org/wiki/Pi) and the argument determines the number of terms. default is 50 terms of the series.
+### gcd
+Takes 2 arguments and returns the greatest integer that divides into them both.
 
-`MathJS.constants.calculateConstants();`
+`BigMathJS.gcd(5n,3n); // 1n`
 
-`MathJS.constants.calculateConstants(100);`
+`BigMathJS.gcd(10n,4n); // 2n`
 
-## constants
-### pi
-The ratio of a circles circumference to its diameter. Well, a rational approximation anyways.
+### lcm
+Takes 2 arguments and returns the smallest integer that can be divided by them both.
 
-`MathJS.constants.pi.value(); // 3.1214754032892937`
+`BigMathJS.lcm(5n, 10n); // 10n`
 
-### e
-Eulers constant, no surprises.
+`BigMathJS.lcm(20n, 3n); // 60n`
 
-`MathJS.constants.e.value(); // 2.718281828459045`
+### mod
+Like a % b, but always returns an integer between 0 to b-1
+
+`BigMathJS.mod(-1n, 10n); // 9n`
+
+`BigMathJS.mod(-10, 3n) // 2n`
+
+###sign
+returns 1n if argument > 0n, -1n when < 0n, and 0n when == 0n
+
+`BigMathJS.sign(-10n); // -1n`
+
+`BigMathJS.sign(5241n); // 1n` 
