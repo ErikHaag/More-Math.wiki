@@ -33,7 +33,13 @@ adds a scaled copy of one row to another
 
 A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}1&2&3\\\\0&1&-5\\\\\\frac{7}{3}&\\frac{11}{3}&1\\end{bmatrix})
 ### augment
+appends the colums of argument to the right of `this`
 
+    let A = new Matrix(2, [1n, 2n, 4n, 5n, 7n, 8n]);
+    let B = new Matrix(1, [3n, 6n, 9n]);
+    A.augment(B);
+
+A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix})
 ### clone
 
 ### dotProduct
