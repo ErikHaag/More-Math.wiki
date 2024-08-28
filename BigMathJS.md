@@ -43,7 +43,7 @@ Like a % b, but always returns an integer between 0 to b-1
 
 `BigMathJS.mod(-10, 3n) // 2n`
 
-###sign
+### sign
 returns 1n if argument > 0n, -1n when < 0n, and 0n when == 0n
 
 `BigMathJS.sign(-10n); // -1n`
