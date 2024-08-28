@@ -97,7 +97,12 @@ _this does not mutate `this`_
 
 returns a decimal expansion of a string, with the recurring section incased in square brackets.
 
-the first argument is the decimal length, where negative values are treated as infinity, the second is the base of the expansion, must be in the range of 2 to 36, and the third argument is the separator between the integer and decimal.
+#### arguments
+1. decimalLength (BigInt): how many digits appear after the decimal separator, negative numbers are treated as infinity, defaults to 3
+1. base (BigInt): the base of the expansion, must be in the range 2-36, defaults to 10
+1. separator (String): a string that separates the integer and decimal, defaults to "."
+
+[//]: # (List End)
 
     let frac = new Rational(1n, 7n);
     console.log(frac.toDecimal()); // "0.142"
