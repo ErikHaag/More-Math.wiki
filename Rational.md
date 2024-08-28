@@ -43,9 +43,9 @@ _this does not mutate `this`_
 
 returns -1n, 0n, or 1n if `this` is >, ==, or < argument respectively
 
-   let frac = new Rational(1n, 3n);
-   console.log(frac.compare(1n)); // -1n
-   console.log(frac.compare(new Rational(-1n, 2n))); // 1n
+    let frac = new Rational(1n, 3n);
+    console.log(frac.compare(1n)); // -1n
+    console.log(frac.compare(new Rational(-1n, 2n))); // 1n
 
 ### div
 divides argument into `this`
@@ -75,8 +75,8 @@ rounds `this` toward zero to the next integer, or does nothing if already an int
 ### inverse
 swaps the numerator and the denominator
 
-   let frac = new Rational(3n, 5n);
-   frac.inverse(); // frac is now 5/3
+    let frac = new Rational(3n, 5n);
+    frac.inverse(); // frac is now 5/3
 
 ### mult
 multiplies argument with `this`
