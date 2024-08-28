@@ -1,6 +1,6 @@
 # Welcome to the More-Math wiki!
 ## Objects
-[MathJS](https://github.com/ErikHaag/More-Math/wiki/MathJS)
+[BigMathJS](https://github.com/ErikHaag/More-Math/wiki/BigMathJS)
 ## Classes
 [Rational](https://github.com/ErikHaag/More-Math/wiki/Rational)
 
