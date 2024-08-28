@@ -11,14 +11,14 @@ A version of [`Math.abs();`](https://developer.mozilla.org/en-US/docs/Web/JavaSc
 ### defactor
 divides the second argument into the first argument until it can't do the division, then returns the remainder.
 
-`BigMathJS.defactor(128, 2); // 1`
+`BigMathJS.defactor(128n, 2n); // 1`
 
-`BigMathJS.defactor(128,3); // 128`
+`BigMathJS.defactor(128n, 3n); // 128`
 
 ### factorial
 returns a BigInt equating to the argument [factorial](https://en.wikipedia.org/wiki/Factorial).
 
-`BigMathJS.factorial(7); // 5040n`
+`BigMathJS.factorial(7n); // 5040n`
 
 `BigMathJS.factorial(5n); // 120n`
 
