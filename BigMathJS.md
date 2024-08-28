@@ -18,9 +18,9 @@ divides the second argument into the first argument until it can't do the divisi
 ### factorial
 returns a BigInt equating to the argument [factorial](https://en.wikipedia.org/wiki/Factorial).
 
-`BigMathJS.bigFactorial(7); // 5040n`
+`BigMathJS.factorial(7); // 5040n`
 
-`BigMathJS.bigFactorial(5n); // 120n`
+`BigMathJS.factorial(5n); // 120n`
 
 ### gcd
 Takes 2 arguments and returns the greatest integer that divides into them both.
