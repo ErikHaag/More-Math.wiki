@@ -20,7 +20,31 @@ A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}\\frac{3}{2}&4\\\\8&\
 
 ### addRow
 
+### augment
+
+### clone
+
+### dotProduct
+
+### gaussianElimination
+
+### hadamardProduct
+
+### inverse
+
+### isSquare
+
+### kroneckerProduct
+
+### outerProduct
+
+### product
+
+### swapRows
+
 ### toLatex
 
     let A = new Matrix(2, [1, 2, new Rational(2n,3n), 10]);
     console.log(A.toLatex()); // "\begin{bmatrix}1&2\\\frac{2}{3}&10\end{bmatrix}"
+
+### transpose
