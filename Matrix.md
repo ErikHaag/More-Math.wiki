@@ -38,7 +38,6 @@ appends the colums of argument to the right of `this`
     let A = new Matrix(2, [1n, 2n, 4n, 5n, 7n, 8n]);
     let B = new Matrix(1, [3n, 6n, 9n]);
     A.augment(B);
-
 A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix})
 ### clone
 
@@ -59,10 +58,10 @@ A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8
 ### product
 the standard matrix product
 
-    let A = new Matrix(1, [1n, 2n, 3n, 4n]);
-    let B = new Matrix(4, [2n, 3n, 5n, 2n]);
+    let A = new Matrix(2, [1n, 1n, 0n, 1n]);
+    let B = new Matrix(1, [3n, 6n]);
     A.product(B);
-A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}2&3&5&2\\\\4&6&10&4\\\\6&9&15&6\\\\8&12&20&8\\end{bmatrix})
+A=![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}9\\\\6\\end{bmatrix})
 ### swapRows
 
 ### toLatex
