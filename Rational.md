@@ -41,7 +41,7 @@ returns copy of `this`, potentially better than `structuredClone();`
 ### compare
 _this does not mutate `this`_
 
-returns -1n, 0n, or 1n if `this` is >, ==, or < argument respectively
+returns -1n, 0n, or 1n if `this` is <, ==, or > argument respectively
 
     let frac = new Rational(1n, 3n);
     console.log(frac.compare(1n)); // -1n
