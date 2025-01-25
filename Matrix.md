@@ -116,6 +116,8 @@ the standard matrix product
     let B = new Matrix(1n, [3n, 6n]);
     A.product(B);
 A = ![](https://latex.codecogs.com/svg.image?\\begin{bmatrix}9\\\\6\\end{bmatrix})
+### resetFlags
+If you directly set the indices of the matrix after calling `determinate`, `gaussianElimination`, or `inverse`; call this function before calling them again.
 ### swapRows
 swaps 2 rows, where 0 is the top row
 
